@@ -1,0 +1,14 @@
+[project]
+name = "mcp-elication"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.10.1",
+    "langchain-mcp-adapters>=0.1.8",
+    "langchain-openai>=0.2.5",
+    "langgraph>=0.2.36",
+    "mcp>=1.9.0",
+    "python-dotenv>=1.1.1",
+]

@@ -1,0 +1,52 @@
+
+## .gitignore
+```gitignore
+# Bytecode / Caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Builds / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual Envs
+.venv/
+venv/
+
+# Env/Secrets
+.env
+.env.*
+!.env.example
+
+# Testing / Coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type check / Linters / Caches
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Not ignored on purpose:
+# uv.lock should be committed
+# .python-version may be committed to pin interpreter
